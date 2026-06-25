@@ -1,5 +1,7 @@
 # Puppeteer HTML to Image Service
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+
 基于 Puppeteer 的 HTML 转图片 HTTP API 服务，用于替代 wkhtmltoimage。
 
 ## 功能特性
